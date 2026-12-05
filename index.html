@@ -14,7 +14,20 @@
 
     <h1>🔐 BlockVault</h1>
 
-    <p>Simple Blockchain Ledger</p>
+    <p>Simple Blockchain Ledger with Proof of Work</p>
+
+    <div class="controls">
+        <label for="difficultySelect">Mining difficulty:</label>
+        <select id="difficultySelect">
+            <option value="1">1 (very easy)</option>
+            <option value="2" selected>2 (easy)</option>
+            <option value="3">3 (medium)</option>
+            <option value="4">4 (hard, may take a few seconds)</option>
+        </select>
+
+        <input type="text" id="dataInput" placeholder="e.g. Bob sends 2 coins to Dave">
+        <button id="addBlockBtn">Mine New Block</button>
+    </div>
 
     <div class="controls">
         <button id="validateBtn">Validate Blockchain</button>

@@ -8,9 +8,13 @@ BlockVault demonstrates how blocks are connected using cryptographic hashes, how
 
 https://akashnath96.github.io/BlockVault/
 
-## 📸 Screenshot
+## 📸 Screenshots
 
-[![BlockVault Demo](blockvault-demo.png)](blockvault-demo.png)
+### Valid chain
+![Valid blockchain](blockvault-demo.png)
+
+### After tampering
+![Tampered blockchain](blockvault-tamper.png)
 
 ## 🚀 Features
 
